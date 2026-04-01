@@ -1,0 +1,4 @@
+DATABASE_URL=postgresql+psycopg://postgres:Zia%401234%21@127.0.0.1:5432/zscaler_portal
+
+PORTAL_ADMIN_USERNAME=admin
+PORTAL_ADMIN_PASSWORD=Zia@1234!
